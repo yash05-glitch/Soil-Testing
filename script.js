@@ -2247,7 +2247,7 @@
       '<div class="sc-grid-workspace sc-grid-workspace-8-4">' +
       '<form id="booking-form" class="sc-card-lg" style="padding:1.5rem;display:flex;flex-direction:column;gap:1.15rem;">' +
       (draft.error ? '<div class="sc-alert sc-alert-error">' + escapeHtml(draft.error) + '</div>' : '') +
-      '<div class="sc-grid-2" style="gap:0.9rem;">' +
+          );
       '<div><label class="sc-label">1. Select Laboratory *</label><select id="bk-lab" class="sc-select" required>' +
       store.labs.map((l) => '<option value="' + l.id + '" ' + (Number(l.id) === Number(lab.id) ? 'selected' : '') + '>' + escapeHtml(l.name + ' (' + l.city + ')') + '</option>').join('') +
       '</select></div>' +
