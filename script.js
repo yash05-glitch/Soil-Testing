@@ -2355,7 +2355,7 @@
       '</div>' +
       '</div>' +
       '</div>'
-const report = store.reports.find((r) => r.reportCode === code);    );
+ );
   }
 
   function renderTrackSamplePage() {
