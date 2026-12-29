@@ -2473,7 +2473,7 @@
 
   function renderHealthCardPage() {
     const code = appState.params.code || appState.selectedReportCode || 'RPT-2026-8801';
-    const report = store.reports.find((r) => r.reportCode === code) || store.reports[0];
+    const report = store.reports.find((r) => r.reportCode === code)
     if (!report) {
       return '<div class="sc-container-sm sc-page-pad"><div class="sc-card" style="padding:2rem;">No reports available yet.</div></div>';
     }
@@ -2559,7 +2559,7 @@
   }
 
   function renderAIAssistantPage() {
-    const report = store.reports.find((r) => r.reportCode === appState.aiReportCode) || store.reports[0];
+    const report = store.reports.find((r) => r.reportCode === code);
     const lang = getLang();
     if (appState.aiMessages.length === 0) {
       appState.aiMessages.push({
